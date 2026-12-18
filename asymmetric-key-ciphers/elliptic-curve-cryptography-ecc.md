@@ -42,7 +42,7 @@ Cryptography uses **elliptic curves** in a simplified form (Weierstras form), wh
 
 * y2 = x3 + \_**a**\_x + _**b**_
 
-For example, the [NIST curve `secp256k1`](https://en.bitcoin.it/wiki/Secp256k1) (used in Bitcoin) is based on an elliptic curve in the form:
+For example, the [SECG curve `secp256k1`](https://en.bitcoin.it/wiki/Secp256k1) (used in Bitcoin) is based on an elliptic curve in the form:
 
 * y2 = x3 + _**7**_ (the above elliptic curve equation, where _**a**_ = **0** and _**b**_ = **7**)
 
